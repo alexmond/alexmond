@@ -12,3 +12,7 @@ I build **open-source tools for the JVM and the AI-agent era** — byte-for-byte
 - **[alexmskills](https://github.com/alexmond/alexmskills)** — a curated Claude Code marketplace of **self-learning** skills and agents.
 
 …plus more Spring & JVM libraries — all on **[the docs hub](https://www.alexmond.org)**.
+
+#### Find me
+
+[Website](https://www.alexmond.org) · [dev.to](https://dev.to/alexmond) · [Reddit](https://www.reddit.com/user/alexmond) · [Hacker News](https://news.ycombinator.com/user?id=alexmond)
